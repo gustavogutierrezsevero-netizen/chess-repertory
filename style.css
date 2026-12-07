@@ -1,0 +1,40 @@
+body {
+  background-color: black;
+  color: white;
+}
+
+h1 {
+  font-family: "Jakarta Sans", Arial, sans-serif;
+  padding: 20px;
+}
+
+p {
+  font-size: 25px;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  padding: 15px;
+}
+
+img, video {
+  max-width: 100%;
+}
+a
+{
+text-decoration: none;
+color:#ffffff;
+padding: 8px 8px 8px 8px;
+
+}
+
+
+@media all and (min-widht:960px){
+
+body
+{
+width:960px;
+margin:auto;
+}
+}
